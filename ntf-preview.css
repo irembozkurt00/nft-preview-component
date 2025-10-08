@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+  background-color: #0D192C;
+}
+p {
+  color: #8BACD9;
+}
+.container {
+  width: 350px;
+  height: 596px;
+  background-color: #15263F;
+  border-radius: 15px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  padding-inline: 24px;
+  padding-top: 24px;
+
+  margin-inline: auto;
+  margin-top: 50px;
+}
+
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.text-container h4 {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 100%;
+
+
+}
+
+.text-container p {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 100%;
+  margin-bottom: 8px;
+}
+
+
+.eth {
+  display: flex;
+  align-items: center;
+  gap:6.48px;
+}
+
+.eth h5 {
+  color: #00FFF8;
+  font-size: 16px;
+  font-weight: 600;
+
+}
+
+.creator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-top: solid 1px #2E405A;
+  padding-top: 16px;
+
+}
+
+.span-creator-name {
+  color: white;
+}
+
+.span-creator-name:hover {
+  color: #00FFF8;
+}
+
+
+.h4-equilibrium:hover {
+  color: #00FFF8;
+}
